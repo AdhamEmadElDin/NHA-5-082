@@ -1,0 +1,40 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+cachedir: .pytest_cache
+rootdir: Student_Performance_Dashboard
+plugins: platformdirs-4.13.0, anyio-4.16.0
+collecting ... collected 31 items
+
+tests/test_dashboard.py::test_dashboard_loads_without_errors PASSED      [  3%]
+tests/test_dashboard.py::test_dashboard_kpis_match_dataset PASSED        [  6%]
+tests/test_dashboard.py::test_subject_filter_reduces_records PASSED      [  9%]
+tests/test_dashboard.py::test_empty_filter_does_not_crash PASSED         [ 12%]
+tests/test_dashboard.py::test_hugging_face_build_runs PASSED             [ 16%]
+tests/test_pipeline.py::test_clean_csv_has_expected_columns PASSED       [ 19%]
+tests/test_pipeline.py::test_clean_csv_has_no_nulls PASSED               [ 22%]
+tests/test_pipeline.py::test_scores_and_attendance_in_range PASSED       [ 25%]
+tests/test_pipeline.py::test_no_duplicate_student_subject_date PASSED    [ 29%]
+tests/test_pipeline.py::test_student_ids_have_s_prefix PASSED            [ 32%]
+tests/test_pipeline.py::test_twelve_standard_subjects PASSED             [ 35%]
+tests/test_pipeline.py::test_performance_bands_match_scores PASSED       [ 38%]
+tests/test_pipeline.py::test_band_boundaries PASSED                      [ 41%]
+tests/test_pipeline.py::test_clean_handles_messy_rows PASSED             [ 45%]
+tests/test_pipeline.py::test_cleaning_script_reproduces_committed_csv PASSED [ 48%]
+tests/test_pipeline.py::test_database_table_counts PASSED                [ 51%]
+tests/test_pipeline.py::test_view_matches_csv PASSED                     [ 54%]
+tests/test_pipeline.py::test_no_orphan_foreign_keys PASSED               [ 58%]
+tests/test_pipeline.py::test_unique_constraint_blocks_duplicate_record PASSED [ 61%]
+tests/test_pipeline.py::test_top_performers_by_subject_returns_top3_per_subject PASSED [ 64%]
+tests/test_pipeline.py::test_attendance_trend_has_only_months_with_data PASSED [ 67%]
+tests/test_pipeline.py::test_average_score_by_month_matches_pandas PASSED [ 70%]
+tests/test_pipeline.py::test_kpi_summary_matches_clean_data PASSED       [ 74%]
+tests/test_pipeline.py::test_correlation_labels[0.05-very weak positive] PASSED [ 77%]
+tests/test_pipeline.py::test_correlation_labels[0.18-weak positive] PASSED [ 80%]
+tests/test_pipeline.py::test_correlation_labels[-0.5-moderate negative] PASSED [ 83%]
+tests/test_pipeline.py::test_correlation_labels[0.9-strong positive] PASSED [ 87%]
+tests/test_pipeline.py::test_all_expected_charts_exist PASSED            [ 90%]
+tests/test_pipeline.py::test_validate_outputs_passes PASSED              [ 93%]
+tests/test_pipeline.py::test_dag_file_defines_expected_tasks PASSED      [ 96%]
+tests/test_pipeline.py::test_full_pipeline_reproduces_results_in_a_clean_copy PASSED [100%]
+
+============================== 31 passed in 8.39s ==============================

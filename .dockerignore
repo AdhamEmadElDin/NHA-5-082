@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.ipynb
+docs
+tests
+airflow
+Visualizations
+DEPI_Data_Analysis_Deliverables

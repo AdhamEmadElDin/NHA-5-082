@@ -1,0 +1,37 @@
+subject,rank,student_id,name,avg_score,records
+Arabic,1,S2024933,Karim Metwally Elsayed,100.0,3
+Arabic,2,S2024579,Tarek Shehata Hassan,100.0,2
+Arabic,3,S2023951,Rana Rizk Mahmoud,100.0,1
+Biology,1,S2023617,Toka Ragab Elsayed,100.0,2
+Biology,2,S2024547,Moaz Hassan Magdy,100.0,1
+Biology,3,S2024952,Jana Darwish Zaki,100.0,1
+Chemistry,1,S2023492,Samy Ali Ragab,100.0,1
+Chemistry,2,S2023533,Ahmed Taha Ahmed,100.0,1
+Chemistry,3,S2024043,Fatma Badawy Mostafa,100.0,1
+Computer Science,1,S2023890,Omar Morsi Fathy,100.0,2
+Computer Science,2,S2023951,Rana Rizk Mahmoud,100.0,2
+Computer Science,3,S2023950,Yasmin Sabry Farouk,99.0,1
+Data Warehousing,1,S2023881,Moaz Abdelrahman Rizk,100.0,2
+Data Warehousing,2,S2024352,Nermine Sabry Younis,100.0,1
+Data Warehousing,3,S2024559,Sara Ibrahim Mansour,99.8,1
+Database Systems,1,S2023533,Ahmed Taha Ahmed,100.0,2
+Database Systems,2,S2023397,Jana Ismail Aboelela,100.0,1
+Database Systems,3,S2024559,Sara Ibrahim Mansour,100.0,1
+Economics,1,S2023568,Fatma Othman Fathy,100.0,1
+Economics,2,S2024237,Habiba Eid Taha,100.0,1
+Economics,3,S2024489,Reem Othman Younis,100.0,1
+English,1,S2024810,Walid Mansour Magdy,100.0,3
+English,2,S2023056,Farida Othman Said,100.0,2
+English,3,S2023951,Rana Rizk Mahmoud,100.0,2
+History,1,S2023056,Farida Othman Said,100.0,2
+History,2,S2023375,Mariam Abdelrahman Rizk,100.0,2
+History,3,S2023037,Hany Mostafa Hamdy,100.0,1
+Mathematics,1,S2024884,Shahd Aboelela Younis,100.0,1
+Mathematics,2,S2024933,Karim Metwally Elsayed,100.0,1
+Mathematics,3,S2023075,Shahd Gamal Salem,98.2,1
+Physics,1,S2023520,Walid Salem Ismail,98.1,1
+Physics,2,S2024271,Ramy Shehata Abdelaziz,96.2,1
+Physics,3,S2023950,Yasmin Sabry Farouk,95.9,1
+Statistics,1,S2023492,Samy Ali Ragab,100.0,1
+Statistics,2,S2023890,Omar Morsi Fathy,100.0,1
+Statistics,3,S2023951,Rana Rizk Mahmoud,100.0,1

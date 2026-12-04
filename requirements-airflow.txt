@@ -1,0 +1,4 @@
+# Only needed to run airflow/airflow_dag.py. Airflow is large; follow the official install guide for your OS
+# (https://airflow.apache.org/docs/apache-airflow/stable/installation/) - on Windows use WSL2 or Docker.
+-r requirements.txt
+apache-airflow
