@@ -1,13 +1,13 @@
 subject,records,avg_score,avg_attendance
-History,749,74.88,85.08
-Arabic,793,74.47,85.42
-English,743,73.47,85.37
-Computer Science,726,73.25,85.54
-Biology,755,72.16,85.38
-Economics,830,71.53,85.8
-Database Systems,753,70.89,85.4
-Data Warehousing,751,69.21,85.21
-Chemistry,812,67.6,85.02
-Statistics,775,67.38,84.9
-Mathematics,764,66.06,85.27
-Physics,796,65.82,85.64
+History,740,74.87,85.08
+Arabic,785,74.44,85.45
+English,735,73.45,85.35
+Computer Science,716,73.28,85.53
+Biology,747,72.03,85.43
+Economics,819,71.48,85.85
+Database Systems,747,70.84,85.4
+Data Warehousing,746,69.18,85.23
+Chemistry,802,67.57,84.95
+Statistics,765,67.32,84.88
+Mathematics,756,65.96,85.21
+Physics,789,65.78,85.65
