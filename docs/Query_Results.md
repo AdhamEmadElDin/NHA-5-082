@@ -54,15 +54,17 @@ GROUP BY month
 ORDER BY month;
 ```
 
-Rows returned: **5**
+Rows returned: **7**
 
 | month   |   records |   avg_attendance |
 |:--------|----------:|-----------------:|
 | 2025-10 |      2207 |            85.36 |
 | 2025-12 |      2168 |            85.53 |
-| 2026-02 |      2125 |            85.16 |
-| 2026-03 |       145 |            84.63 |
-| 2026-04 |      1990 |            85.17 |
+| 2026-01 |        10 |            84.02 |
+| 2026-02 |      2158 |            85.17 |
+| 2026-03 |       172 |            84.83 |
+| 2026-04 |      2013 |            85.17 |
+| 2026-05 |         7 |            80.39 |
 
 ## attendance_trend_by_subject
 
@@ -82,18 +84,18 @@ Rows returned: **12**
 
 | subject          |   records |   avg_attendance |
 |:-----------------|----------:|-----------------:|
-| Economics        |       763 |            85.84 |
-| Physics          |       754 |            85.63 |
-| Computer Science |       680 |            85.51 |
-| Arabic           |       739 |            85.42 |
-| Biology          |       705 |            85.4  |
-| Database Systems |       712 |            85.37 |
-| English          |       695 |            85.31 |
-| Data Warehousing |       707 |            85.19 |
-| Mathematics      |       712 |            85.16 |
-| History          |       697 |            85.02 |
-| Chemistry        |       752 |            84.88 |
-| Statistics       |       719 |            84.81 |
+| Economics        |       774 |            85.78 |
+| Physics          |       761 |            85.62 |
+| Computer Science |       690 |            85.51 |
+| Arabic           |       747 |            85.38 |
+| Database Systems |       718 |            85.37 |
+| Biology          |       713 |            85.34 |
+| English          |       703 |            85.33 |
+| Mathematics      |       720 |            85.23 |
+| Data Warehousing |       712 |            85.17 |
+| History          |       706 |            85.02 |
+| Chemistry        |       762 |            84.95 |
+| Statistics       |       729 |            84.83 |
 
 ## average_score_by_month
 
@@ -108,15 +110,17 @@ GROUP BY month
 ORDER BY month;
 ```
 
-Rows returned: **5**
+Rows returned: **7**
 
 | month   |   records |   avg_score |
 |:--------|----------:|------------:|
 | 2025-10 |      2334 |       70.78 |
 | 2025-12 |      2294 |       70.39 |
-| 2026-02 |      2247 |       70.53 |
-| 2026-03 |       157 |       70.3  |
-| 2026-04 |      2115 |       70.18 |
+| 2026-01 |        10 |       77.21 |
+| 2026-02 |      2280 |       70.55 |
+| 2026-03 |       184 |       71.39 |
+| 2026-04 |      2138 |       70.23 |
+| 2026-05 |         7 |       71.8  |
 
 ## average_score_by_subject
 
@@ -136,18 +140,18 @@ Rows returned: **12**
 
 | subject          |   records |   avg_score |   avg_attendance |
 |:-----------------|----------:|------------:|-----------------:|
-| History          |       740 |       74.87 |            85.08 |
-| Arabic           |       785 |       74.44 |            85.45 |
-| English          |       735 |       73.45 |            85.35 |
-| Computer Science |       716 |       73.28 |            85.53 |
-| Biology          |       747 |       72.03 |            85.43 |
-| Economics        |       819 |       71.48 |            85.85 |
-| Database Systems |       747 |       70.84 |            85.4  |
-| Data Warehousing |       746 |       69.18 |            85.23 |
-| Chemistry        |       802 |       67.57 |            84.95 |
-| Statistics       |       765 |       67.32 |            84.88 |
-| Mathematics      |       756 |       65.96 |            85.21 |
-| Physics          |       789 |       65.78 |            85.65 |
+| History          |       749 |       74.88 |            85.08 |
+| Arabic           |       793 |       74.47 |            85.42 |
+| English          |       743 |       73.47 |            85.37 |
+| Computer Science |       726 |       73.25 |            85.54 |
+| Biology          |       755 |       72.16 |            85.38 |
+| Economics        |       830 |       71.53 |            85.8  |
+| Database Systems |       753 |       70.89 |            85.4  |
+| Data Warehousing |       751 |       69.21 |            85.21 |
+| Chemistry        |       812 |       67.6  |            85.02 |
+| Statistics       |       775 |       67.38 |            84.9  |
+| Mathematics      |       764 |       66.06 |            85.27 |
+| Physics          |       796 |       65.82 |            85.64 |
 
 ## performance_distribution
 
@@ -166,9 +170,9 @@ Rows returned: **3**
 
 | performance   |   records |   percentage |
 |:--------------|----------:|-------------:|
-| High          |      2215 |        24.22 |
-| Medium        |      4976 |        54.4  |
-| Low           |      1956 |        21.38 |
+| High          |      2255 |        24.39 |
+| Medium        |      5019 |        54.28 |
+| Low           |      1973 |        21.34 |
 
 ## attendance_by_performance_level
 
@@ -188,9 +192,9 @@ Rows returned: **3**
 
 | performance   |   records |   avg_attendance |
 |:--------------|----------:|-----------------:|
-| High          |      2091 |            87.76 |
-| Medium        |      4718 |            85.28 |
-| Low           |      1826 |            82.52 |
+| High          |      2131 |            87.7  |
+| Medium        |      4761 |            85.29 |
+| Low           |      1843 |            82.55 |
 
 ## students_at_risk
 
@@ -211,7 +215,7 @@ Rows returned: **60**
 
 | student_id   | name                   |   records |   avg_score |   avg_attendance |
 |:-------------|:-----------------------|----------:|------------:|-----------------:|
-| S2024259     | Rana Mahmoud Rizk      |         8 |       41.52 |            72.05 |
+| S2024259     | Rana Mahmoud Rizk      |         8 |       41.53 |            72.05 |
 | S2023313     | Farida Said Sabry      |        10 |       42.53 |            79.44 |
 | S2023203     | Mahmoud Othman Saad    |        11 |       43.59 |            71.22 |
 | S2023666     | Mostafa Magdy Darwish  |         8 |       45.83 |            77.04 |
